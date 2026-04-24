@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💻 Mujtaba OS - Terminal_v2.0.44
 
-## Getting Started
+> Engineering high-performance digital experiences and documenting the journey of software architecture and design excellence.
 
-First, run the development server:
+A premium, technical, and cyberpunk-inspired personal blog built with modern web technologies. This project serves as a digital portfolio and a technical journal, wrapped in a high-performance "Boys Theme" aesthetic featuring glassmorphism, neon accents, and fluid animations.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Tech Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Framework:** [Next.js 16.2.4 (Turbopack)](https://nextjs.org/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Content Management:** [Sanity.io](https://www.sanity.io/)
+- **Components:** [shadcn/ui](https://ui.shadcn.com/) & Radix UI
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/) & Custom SVGs
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Key Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Cyber/Terminal Aesthetic:** Deep black backgrounds, neon primary colors, glassmorphic cards, and 3D tilt hover effects.
+- **Dynamic CMD+K Search:** An animated command palette to instantly search and navigate through blog modules.
+- **Headless CMS Integration:** Powered by Sanity for seamless content creation, category management, and author profiles.
+- **Interactive Custom Cursor:** A trailing glowing cursor that enhances the sci-fi user experience.
+- **Responsive Layout:** Beautifully scaled typography and grid layouts that work perfectly on mobile and desktop.
 
-## Learn More
+## 🛠️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Node.js 18+ 
+- npm or yarn
+- A Sanity.io account and project setup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1. **Clone the repository**
+   ```bash
+   git clone <your-repository-url>
+   cd personal-blogs
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **Set up environment variables**
+   Create a `.env.local` file in the root directory and add your Sanity configuration:
+   ```env
+   NEXT_PUBLIC_SANITY_PROJECT_ID=your_project_id
+   NEXT_PUBLIC_SANITY_DATASET=production
+   ```
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Access the application**
+   Open [http://localhost:3000](http://localhost:3000) in your browser. To access the Sanity Studio content manager, go to [http://localhost:3000/studio](http://localhost:3000/studio).
+
+## 📂 Project Structure
+
+- `/app`: Next.js 14+ App Router configuration, pages, and global styles.
+- `/components`: Reusable UI components including the Navbar, Footer, BlogCards, and shadcn/ui elements.
+- `/sanity`: Headless CMS schema definitions, plugins, and client configurations.
+- `/lib`: Helper functions and TypeScript type definitions.
+
+## 📡 System Status
+
+- **Node:** US-EAST-01
+- **Latency:** Optimized
+- **Network:** Live
+
+---
+*© 2026 Syed Mujtaba Abbas // Powered by Advanced Intelligence*
