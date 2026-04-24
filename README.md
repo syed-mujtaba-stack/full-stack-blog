@@ -34,8 +34,8 @@ A premium, technical, and cyberpunk-inspired personal blog built with modern web
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
-   cd personal-blogs
+   git clone https://github.com/syed-mujtaba-stack/full-stack-blog.git
+   cd full-stack-blog
    ```
 
 2. **Install dependencies**
